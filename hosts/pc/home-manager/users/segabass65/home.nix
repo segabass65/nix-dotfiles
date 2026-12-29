@@ -9,6 +9,9 @@
       pkgs.corefonts
       pkgs.git-filter-repo
       pkgs.gnome-tweaks
+      pkgs.gnomeExtensions.blur-my-shell
+      pkgs.gnomeExtensions.caffeine
+      pkgs.gnomeExtensions.runcat
       pkgs.htop
       pkgs.imagemagick
       pkgs.ouch
