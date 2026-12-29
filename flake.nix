@@ -1,5 +1,5 @@
 {
-  description = "👤 segabass65's multi-host ❄️ NixOS dotfiles";
+  description = "❄️ Multi-host NixOS dotfiles";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
