@@ -1,9 +1,8 @@
-{ config, inputPkgs, osConfig, pkgs, pkgs2205, ... }: {
+{ config, osConfig, pkgs, pkgs2205, ... }: {
   home = {
     homeDirectory = "/home/${config.home.username}";
 
     packages = [
-      inputPkgs.easyspeak
       pkgs.android-tools
       pkgs.cmatrix
       pkgs.corefonts

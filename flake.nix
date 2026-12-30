@@ -8,7 +8,6 @@
     utils.url = "github:numtide/flake-utils";
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.7.0";
-    easyspeak.url = "github:ctsdownloads/easyspeak";
   };
 
   outputs = {
@@ -16,7 +15,6 @@
     nixpkgs,
     nixpkgs-2205,
     utils,
-    easyspeak,
     ...
   } @ inputs: utils.lib.eachDefaultSystem (system: let
     pkgs = nixpkgs.legacyPackages.${system};
@@ -47,9 +45,7 @@
         specialArgs = {
           inherit inputs;
 
-          inputPkgs = with nixpkgsAttrs; {
-            easyspeak = easyspeak.packages.${system}.default;
-          };
+          inputPkgs = with nixpkgsAttrs; { };
         } // specialArgs;
       };
 
