@@ -1,7 +1,14 @@
-HOST ?= pc
+.PHONY: all install rebuild
+
+all: rebuild
+
+install: HOST ?= pc
+
+install:
+	@nixos-install --flake "path:.#$(HOST)"
 
 
-.PHONY: rebuild
+rebuild: HOST ?=
 
 rebuild:
 	@nixos-rebuild switch --flake "path:.#$(HOST)"
