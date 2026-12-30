@@ -1,7 +1,7 @@
 <div align="center">
   <h1>
     <img src="https://avatars.githubusercontent.com/u/487568?s=280&v=4" width="256"><br>
-    Multi-host NixOS dotfiles 📜<br>
+    Multi-host NixOS dotfiles ❄️<br>
     <img src="https://img.shields.io/badge/Flake-purple?style=for-the-badge" alt="Flake">
     <img src="https://img.shields.io/badge/Hosts-3-blue?style=for-the-badge" alt="3 Hosts">
     <img src="https://img.shields.io/badge/Home_Manager-orange?style=for-the-badge" alt="Home Manager">
