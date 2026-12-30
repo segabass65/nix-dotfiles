@@ -29,12 +29,20 @@ You are welcome to reuse parts of it, but expect to adapt and modify it<!--
 
 ## ⬇️ Installation
 
-To apply the system configuration for the 'pc' host, run this inside the<!-- 
---> repository directory:
-
 > [!TIP]
-> Replace `pc` with the actual hostname for other hosts.
+> `make install` defaults to `pc`. Pass `HOST=<hostname>` to use another host.
 
-```bash
-sudo nixos-rebuild switch --flake .#pc
-```
+1. **Install NixOS:**
+    Boot into the NixOS installer and run this inside the repository<!-- 
+    --> directory:
+
+    ```bash
+    sudo make install
+    ```
+
+2. **Rebuild the system:**
+    After installation, apply configuration changes with:
+
+    ```bash
+    sudo make rebuild
+    ```
