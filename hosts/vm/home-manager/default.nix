@@ -1,12 +1,10 @@
-{ inputPkgs, inputs, ... }: {
+{ inputs, ... }: {
   imports = [
     ./users
   ];
 
   home-manager = {
-    extraSpecialArgs = {
-      inherit inputs inputPkgs;
-    };
+    extraSpecialArgs = { inherit inputs; };
 
     useGlobalPkgs = true;
     useUserPackages = true;

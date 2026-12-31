@@ -42,11 +42,7 @@
           }
         ];
 
-        specialArgs = {
-          inherit inputs;
-
-          inputPkgs = with nixpkgsAttrs; { };
-        } // specialArgs;
+        specialArgs = { inherit inputs; } // specialArgs;
       };
 
       # Helper to simplify Home Manager user configuration setup.
